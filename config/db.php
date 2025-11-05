@@ -1,0 +1,2 @@
+<?php
+// Connexion PDO singleton
