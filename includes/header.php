@@ -1,0 +1,2 @@
+<?php
+// En-tête global
