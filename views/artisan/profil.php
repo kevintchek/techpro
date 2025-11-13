@@ -1,0 +1,2 @@
+<?php
+// Vue profil public
