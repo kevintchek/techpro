@@ -1,0 +1,2 @@
+<?php
+// Vue édition annonce

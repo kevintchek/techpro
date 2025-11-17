@@ -1,0 +1,2 @@
+<?php
+// Vue création annonce
