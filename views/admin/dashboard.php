@@ -1,0 +1,2 @@
+<?php
+// Vue dashboard admin
