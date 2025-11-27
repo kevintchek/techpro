@@ -1,0 +1,2 @@
+<?php
+// Chargeur de modèles

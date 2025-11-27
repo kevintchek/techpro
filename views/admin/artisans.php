@@ -1,0 +1,2 @@
+<?php
+// Vue gestion artisans
