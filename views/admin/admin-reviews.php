@@ -1,0 +1,2 @@
+<?php
+// Vue modération avis
